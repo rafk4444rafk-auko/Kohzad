@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<title>KOOHZAD | Premium Downloads</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: 'Montserrat', sans-serif;
+  background: radial-gradient(circle at top, #0f2027, #000);
+  overflow: hidden;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Animated glow */
+body::before {
+  content: "";
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(0,140,255,0.25), transparent 60%);
+  animation: move 10s infinite alternate;
+}
+
+@keyframes move {
+  from { transform: translate(-200px, -200px); }
+  to { transform: translate(200px, 200px); }
+}
+
+/* Background Text */
+.bg-text {
+  position: absolute;
+  font-size: 18vw;
+  font-weight: 700;
+  color: rgba(255,255,255,0.03);
+  letter-spacing: 15px;
+  user-select: none;
+}
+
+/* Glass Box */
+.card {
+  position: relative;
+  width: 360px;
+  padding: 35px;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(15px);
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.6);
+  z-index: 2;
+}
+
+.card h1 {
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.card p {
+  font-size: 13px;
+  opacity: 0.75;
+  margin-bottom: 20px;
+}
+
+.btn {
+  display: block;
+  margin: 12px 0;
+  padding: 14px;
+  border-radius: 14px;
+  text-decoration: none;
+  color: white;
+  font-size: 15px;
+  background: linear-gradient(135deg,#00c6ff,#0072ff);
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(0,114,255,0.5);
+}
+
+footer {
+  margin-top: 20px;
+  font-size: 11px;
+  opacity: 0.5;
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg-text">KOOHZAD</div>
+
+<div class="card">
+  <h1>KOOHZAD</h1>
+  <p>Premium Download Hub</p>
+
+  <a class="btn" href="files/app.apk">دانلود برنامه</a>
+  <a class="btn" href="files/game.zip">دانلود بازی</a>
+  <a class="btn" href="files/file.pdf">دانلود PDF</a>
+
+  <footer>© 2025 KOOHZAD</footer>
+</div>
+
+</body>
+</html>
